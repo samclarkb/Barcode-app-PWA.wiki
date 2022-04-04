@@ -9,14 +9,19 @@ Gelukkig viel het me de eerste week reuze mee. Na de presentaties aangehoord te 
 
 <img src='https://github.com/samclarkb/Barcode-app-PWA/blob/main/public/images/wiki1.png'/>
 
+### Week 2
+
+Ik had nog nooit gehoord van een manifest.json file, maar zoals ik het interpreteer is het een json file waar je wat algemene informatie over de applicatie in zet. Neem bijvoorbeeld de naam van de app en het icoontje van de app. Je kunt ook aangeven hoe je de app wilt tonen in de browser. Door display op 'standalone' te zetten  wordt de gebruikelijke navigatiebar in de browser niet getoond. Zo krijgt de applicatie meer het uiterlijk van een native app. Wanneer je de display op 'browser' zet, krijt de gebruiker de navigatiebar wel te zien en zal de app meer aanvoelen als een website.
+
+``` JS
+"display": "standalone"
+```
+
 
 Ik probeerde een code comment te plaatsen in de manifest.json file, maar tot mijn verbazing kreeg ik toen een error melding. Blijkbaar is het niet toe gestaan om code comments in een json file te plaatsen. 
 
 <img src='https://github.com/samclarkb/Barcode-app-PWA/blob/main/public/images/jsonComment.png' width='500px'/>
 
-
-
-### Week 2
 
 ### Week 3
 
