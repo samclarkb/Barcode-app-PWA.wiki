@@ -9,6 +9,13 @@ Gelukkig viel het me de eerste week reuze mee. Na de presentaties aangehoord te 
 
 <img src='https://github.com/samclarkb/Barcode-app-PWA/blob/main/public/images/wiki1.png'/>
 
+
+Ik probeerde een code comment te plaatsen in de manifest.json file, maar tot mijn verbazing kreeg ik toen een error melding. Blijkbaar is het niet toe gestaan om code comments in een json file te plaatsen. 
+
+<img src='https://github.com/samclarkb/Barcode-app-PWA/blob/main/public/images/jsonComment.png' width='500px'/>
+
+
+
 ### Week 2
 
 ### Week 3
