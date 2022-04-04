@@ -49,6 +49,13 @@ if ('serviceWorker' in navigator) {
 
 ```
 
+Omdat de service worker reageert op wat er in de app gebeurd heeft het een andere benadering nodig dan wanneer je 'normale' functies schrijft. In plaats van window gebruik je binnen de service-worker.js het 'self' object. Dus, stel je wilt een functie schrijven die wacht totdat er een bepaalde gebeurtenis gebeurt, schrijf je dat d.m.v. self.addEventListener.
+
+``` js
+self.addEventListener('activate', evt => {
+	console.log('service worker has been activated')
+})
+```
 
 ### Week 3
 
