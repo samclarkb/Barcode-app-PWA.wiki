@@ -63,5 +63,10 @@ self.addEventListener('activate', evt => {
 })
 ```
 
+Een service worker kan er ook voor zorgen dat de app offline tot op zekere hoogte functioneert. De service worker fungeert als een proxy tussen de browser en de server. Een service worker kan gegevens uit de server halen en die opslaan in de cache, zodat je die in de toekomst (bijvoorbeeld wanneer je offline bent) kunt gebruiken. Dit princiepe wordt pre-caching genoemd. De twee onderstaande afbeeldingen hebben mij geholpen bij het begrijpen van dit principe.
+
+<img src='https://github.com/samclarkb/Barcode-app-PWA/blob/main/public/images/preCaching1.png' width='500px'/>
+<img src='https://github.com/samclarkb/Barcode-app-PWA/blob/main/public/images/preCaching2.png' width='500px'/>
+
 ### Week 3
 
