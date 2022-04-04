@@ -22,7 +22,13 @@ Door deze link in de head van je HTML te zetten link je de json file met de HTML
 <link rel="manifest" href="manifest.json" />
 ```
 
-Nadat ik alle info in de manifest.json had gezet en de bovenstaande link in mijn head.ejs gezet, dacht ik dat het zou gaan werken maar helaas was dit niet het geval.
+Nadat ik alle info in de manifest.json had gezet en de bovenstaande link in mijn head.ejs gezet, dacht ik dat het zou gaan werken maar helaas was dit niet het geval. Na een lange zoeken kwam ik erachter dat ik het path van de afbeeldingen niet goed had meegegeven. Dit heb ik vervolgens correct aangepast. Nog steeds kreeg ik een error wat te maken had met de grootte van de afbeeldingen. Een medestudent wees mij erop dat voor dit probleem een handige generator bestaat. https://www.simicart.com/manifest-generator.html/ deze generator genereert het icoon naar de juiste afbeeldingen.
+
+<img src='https://github.com/samclarkb/Barcode-app-PWA/blob/main/public/images/manifestWerkend.png' width='500px'/>
+
+Mijn manifest geeft nu geen errors en of waarschuwingen meer, dus dat is top. Het gekke is alleen wel dat ik de manifest.json alleen maar te zien krijg wanneer ik data ophaal. Wanneer ik mij op de home pagina bevindt en op manifest druk, krijg ik 'geen manifest waargenomen' te zien. Ik heb werkelijk waar geen idee hoe ik dit op moet lossen, dus dit ga ik morgen aan een van de leraren vragen. Ik weet ook eerlijk gezegd niet of het normaal is dat ik de manifest.json alleen maar te zien krijg wanneer ik data ophaal.
+
+<img src='https://github.com/samclarkb/Barcode-app-PWA/blob/main/public/images/manifestError.png' width='500px'/>
 
 Ik probeerde een code comment te plaatsen in de manifest.json file, maar tot mijn verbazing kreeg ik toen een error melding. Blijkbaar is het niet toe gestaan om code comments in een json file te plaatsen. 
 
