@@ -22,6 +22,8 @@ Door deze link in de head van je HTML te zetten link je de json file met de HTML
 <link rel="manifest" href="manifest.json" />
 ```
 
+Nadat ik alle info in de manifest.json had gezet en de bovenstaande link in mijn head.ejs gezet, dacht ik dat het zou gaan werken maar helaas was dit niet het geval.
+
 Ik probeerde een code comment te plaatsen in de manifest.json file, maar tot mijn verbazing kreeg ik toen een error melding. Blijkbaar is het niet toe gestaan om code comments in een json file te plaatsen. 
 
 <img src='https://github.com/samclarkb/Barcode-app-PWA/blob/main/public/images/jsonComment.png' width='500px'/>
