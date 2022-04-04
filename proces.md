@@ -17,6 +17,10 @@ Ik had nog nooit gehoord van een manifest.json file, maar zoals ik het interpret
 "display": "standalone"
 ```
 
+Door deze link in de head van je HTML te zetten link je de json file met de HTML.
+```js
+<link rel="manifest" href="manifest.json" />
+```
 
 Ik probeerde een code comment te plaatsen in de manifest.json file, maar tot mijn verbazing kreeg ik toen een error melding. Blijkbaar is het niet toe gestaan om code comments in een json file te plaatsen. 
 
