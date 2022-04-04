@@ -9,7 +9,7 @@ Gelukkig viel het me de eerste week reuze mee. Na de presentaties aangehoord te 
 
 <img src='https://github.com/samclarkb/Barcode-app-PWA/blob/main/public/images/wiki1.png'/>
 
-### Week 2
+### Week 2 & 3
 
 Ik had nog nooit gehoord van een manifest.json file, maar zoals ik het interpreteer is het een json file waar je wat algemene informatie over de applicatie in zet. Neem bijvoorbeeld de naam van de app en het icoontje van de app. Je kunt ook aangeven hoe je de app wilt tonen in de browser. Door display op 'standalone' te zetten  wordt de gebruikelijke navigatiebar in de browser niet getoond. Zo krijgt de applicatie meer het uiterlijk van een native app. Wanneer je de display op 'browser' zet, krijt de gebruiker de navigatiebar wel te zien en zal de app meer aanvoelen als een website.
 
@@ -86,5 +86,23 @@ self.addEventListener('install', evt => {
 })
 ```
 
-### Week 3
+De volgende stap is om een functie te schrijven die ook daadwerkelijk iets uit de cache ophaalt. Op het moment wordt er alleen iets ingestopt. De onderstaande code zorgt ervoor dat ik data uit de cache haal in plaats vanuit de server. De functie checkt of er iets in de cache staat dat matcht aan evt.request. Wanneer dit het geval is, haalt de functie de data uit de cache in plaats vanuit de server. Dit is precies wat je nodig hebt als je wilt dat je app het ook doet wanneer je geen internetverbinding hebt. Het gene wat achter || staat wordt, in dit geval, uitgevoerd wanneer er geen match is gevonden. Mocht er geen match worden gevonden voert de functie de originele fetch (server) uit. Dit kan je zien als een soort back-up plan.
+
+``` js
+// Every time a fetch occur, this function will run
+self.addEventListener('fetch', evt => {
+	// if the cache contains something with evt.request than return it from the cache instead of the server.
+	evt.respondWith(
+		caches.match(evt.request).then(cacheRes => {
+			return cacheRes || fetch(evt.request) // If the cache is empty, than run the original fetch from the server.
+		})
+	)
+})
+```
+
+Tof om te zien dat de app gewoon werkt wanneer er geen internetverbinding is.
+
+<img src='https://github.com/samclarkb/Barcode-app-PWA/blob/main/public/images/offline.png' width='500px'/>
+
+
 
