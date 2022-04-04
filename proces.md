@@ -30,6 +30,8 @@ Ik probeerde een code comment te plaatsen in de manifest.json file, maar tot mij
 
 Deze week ben ik ook geïntroduceerd aan service worker (hier had ik voorheen nog nooit van gehoord). Een service worker kan een progressive web app bepaalde dingen laten doen die een native app ook kan. Zo kan een service worker er voor zorgen dat content offline getoond kan worden aan de gebruiker en een service worker kan er bijvoorbeeld ook voor zorgen dat je push notifications kan sturen naar de gebruiker.
 
+Als ik opzoek ga naar de definitie van een service worker, wordt er ook veel gesproken over dat het draait op een single thread op achtergrond. Wat dit precies inhoud snap ik niet helemaal. Ik begrijp wel dat de service worker geen toegang heeft tot de DOM en dat hij luistert naar gebeurtenissen die plaatsvinden binnen de app.
+
 
 ### Week 3
 
