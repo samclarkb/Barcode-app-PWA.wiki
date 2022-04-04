@@ -32,6 +32,8 @@ Deze week ben ik ook geïntroduceerd aan service worker (hier had ik voorheen no
 
 Als ik opzoek ga naar de definitie van een service worker, wordt er ook veel gesproken over dat het draait op een single thread op achtergrond. Wat dit precies inhoud snap ik niet helemaal. Ik begrijp wel dat de service worker geen toegang heeft tot de DOM en dat hij luistert naar gebeurtenissen die plaatsvinden binnen de app.
 
+Ik ben begonnen met maken van 
+
 
 ### Week 3
 
