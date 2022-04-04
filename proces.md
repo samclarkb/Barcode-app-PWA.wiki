@@ -28,6 +28,8 @@ Ik probeerde een code comment te plaatsen in de manifest.json file, maar tot mij
 
 <img src='https://github.com/samclarkb/Barcode-app-PWA/blob/main/public/images/jsonComment.png' width='500px'/>
 
+Deze week ben ik ook geïntroduceerd aan service worker (hier had ik voorheen nog nooit van gehoord). Een service worker kan een progressive web app bepaalde dingen laten doen die een native app ook kan. Zo kan een service worker er voor zorgen dat content offline getoond kan worden aan de gebruiker en een service worker kan er bijvoorbeeld ook voor zorgen dat je push notifications kan sturen naar de gebruiker.
+
 
 ### Week 3
 
