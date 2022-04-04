@@ -68,5 +68,23 @@ Een service worker kan er ook voor zorgen dat de app offline tot op zekere hoogt
 <img src='https://github.com/samclarkb/Barcode-app-PWA/blob/main/public/images/preCaching1.png' width='500px'/>
 <img src='https://github.com/samclarkb/Barcode-app-PWA/blob/main/public/images/preCaching2.png' width='500px'/>
 
+Na heel wat struggles en typefouten is het mij gelukt om wat files in de cache op te slaan. Iedere keer dat de service worker opnieuw wordt geïnstalleerd worden de files die in de 'assets' array staan, opgeslagen in de cache. evt.waituntill zorgt ervoor dat, in dit geval, het installeren van de service worker moet wachten totdat de promise is resolved of rejected. 
+
+``` js
+const assets = ['/', '/styles/style.css'] // Stuff I want in the cache
+
+// Acts on the install event.
+self.addEventListener('install', evt => {
+	console.log('service worker has been installed')
+	// When the service worker get installed, the service worker will put the assets in the cache for future events
+	evt.waitUntil(
+		// Basically waits until this function is done. after that the install event will occur
+		caches.open(staticCache).then(cache => {
+			cache.addAll(assets)
+		})
+	)
+})
+```
+
 ### Week 3
 
