@@ -32,7 +32,22 @@ Deze week ben ik ook geïntroduceerd aan service worker (hier had ik voorheen no
 
 Als ik opzoek ga naar de definitie van een service worker, wordt er ook veel gesproken over dat het draait op een single thread op achtergrond. Wat dit precies inhoud snap ik niet helemaal. Ik begrijp wel dat de service worker geen toegang heeft tot de DOM en dat hij luistert naar gebeurtenissen die plaatsvinden binnen de app.
 
-Ik ben begonnen met maken van 
+Voordat je de service worker kan gebruiken moet je hem eerst registreren. Het is een best practice om dat in een app.js te zetten. De onderstaande code zegt in feite: wanneer de browser service workers ondersteund, registreer de service worker dan.
+
+``` js
+
+if ('serviceWorker' in navigator) {
+	window.addEventListener('load', function () {
+		navigator.serviceWorker
+			.register('../service-worker.js')
+
+			.then(function (registration) {
+				return registration.update()
+			})
+	})
+}
+
+```
 
 
 ### Week 3
