@@ -3,11 +3,7 @@
 ### Week 1
 De eerste twee dagen van het van het vak waren in het begin wat overweldigend, maar gelukkig draaide ik al gauw bij en zit ik voor mijn gevoel op het goede spoor. Toen ik een paar weken terug hoorde dat we de app van WAFS tijdens dit vak op Node moest laten draaien, werd ik een beetje zenuwachtig. Vorig jaar tijdens blok tech liep ik tegen ontzettend veel problemen aan, wat er in resulteerde dat ik het blok niet heb gehaald. 
 
-Gelukkig viel het me de eerste week reuze mee. Na de presentaties aangehoord te hebben en samen met wat klasgenoten aan de opdrachten hebben te gewerkt, kwam ik erachter dat het een en ander wel is blijven hangen. Zo begreep ik nog hoe EJS werkte en pakte ik het routen ook aardig snel op. Uiteraard liep ik wel tegen het een en ander aan, sommige daarvan heb ik hieronder beschreven:
-
-<img src='https://github.com/samclarkb/Barcode-app-PWA/blob/main/public/images/wiki2.png'/>
-
-<img src='https://github.com/samclarkb/Barcode-app-PWA/blob/main/public/images/wiki1.png'/>
+Gelukkig viel het me de eerste week reuze mee. Na de presentaties aangehoord te hebben en samen met wat klasgenoten aan de opdrachten hebben te gewerkt, kwam ik erachter dat het een en ander wel is blijven hangen. Zo begreep ik nog hoe EJS werkte en pakte ik het routen ook aardig snel op. Uiteraard liep ik wel tegen het een en ander aan, maar het verliep vrij soepel.
 
 ### Week 2 & 3
 
@@ -114,6 +110,12 @@ Het probleem dat de manifest.json niet te zien was op home.ejs heb ik ook opgelo
 ```
 
 <img src='https://github.com/samclarkb/Barcode-app-PWA/blob/main/public/images/headError.png' width='500px'/>
+
+Ik heb een offline fallback pagina gemaakt voor pagina's die niet worden opgeslagen in de cache. Door de volgende catch achter de fetch te zetten:
+
+``` js
+.catch(() => caches.match('/offline'))
+```
 
 
 
