@@ -104,5 +104,16 @@ Tof om te zien dat de app gewoon werkt wanneer er geen internetverbinding is.
 
 <img src='https://github.com/samclarkb/Barcode-app-PWA/blob/main/public/images/offline.png' width='500px'/>
 
+Het probleem dat de manifest.json niet te zien was op home.ejs heb ik ook opgelost. Declan wees me erop dat mijn manifest.json niet in de body zat in plaats van in de head. 
+
+``` js
+<html lang="en"></html>
+	<head>
+		<%- include('layout/head'); %>
+	</head>
+```
+
+<img src='https://github.com/samclarkb/Barcode-app-PWA/blob/main/public/images/headError.png' width='500px'/>
+
 
 
