@@ -124,10 +124,10 @@ Om de applicatie te optimaliseren heb ik een paar dingen toegevoegd. Eén daarva
 "minify-css": "minify ./public/styles/style.css > ./public/styles/style.min.css"
 ```
 
-Zie het verschil aan bestandsgrootte tussen voor en na het toepassen van minify:
+Zie het verschil aan bestandsgrootte tussen voor en na het toepassen van minify op de file: barcode.js:
 
-<img src='https://github.com/samclarkb/Barcode-app-PWA/blob/main/public/images/beforeMinify.png' width='400px'/>
-<img src='https://github.com/samclarkb/Barcode-app-PWA/blob/main/public/images/afterMinify.png' width='400px'/>
+<img src='https://github.com/samclarkb/Barcode-app-PWA/blob/main/public/images/beforeMinify.png' width='500px'/>
+<img src='https://github.com/samclarkb/Barcode-app-PWA/blob/main/public/images/afterMinify.png' width='500px'/>
 
 Voor extra optimalisatie heb ik het de srcset property toegepast op de image op de resultaten pagina. De srcset property laat de browser checken welke van de opgegeven mogelijkheden het beste uitkomt.
 
