@@ -116,6 +116,26 @@ Ik heb een offline fallback pagina gemaakt voor pagina's die niet worden opgesla
 ``` js
 .catch(() => caches.match('/offline'))
 ```
+Om de applicatie te optimaliseren heb ik een paar dingen toegevoegd. Eén daarvan is Minify, Minify is een NPM package die files kleiner maakt. Het gebruik van kleinere files heeft vervolgens weer een positieve bijdrage aan de performance van de app. Door de ondersteunde code in mijn package.json te zetten, kan ik de gecomprimeerde files aanroepen in mijn code.
+
+``` js
+"minify-barcode-js": "minify ./public/scripts/modules/barcode.js > ./public/scripts/modules/barcode.min.js",
+"minify-ui-js": "minify ./public/scripts/modules/ui.js > ./public/scripts/modules/ui.min.js",
+"minify-css": "minify ./public/styles/style.css > ./public/styles/style.min.css"
+```
+
+Voor extra optimalisatie heb ik het de srcset property toegepast op de image op de resultaten pagina. De srcset property laat de browser checken welke van de opgegeven mogelijkheden het beste uitkomt.
+
+```js
+<img src="<%=product.image_url %>"
+  srcset="
+  <%= product.image_url %> 800w, 
+  <%= product.image_small_url %> 400w, 
+  <%= product.image_thumb_url %> 200w"
+  alt="Product image"
+/>
+```
+
 
 
 
